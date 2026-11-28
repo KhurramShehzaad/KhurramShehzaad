@@ -17,9 +17,9 @@
 
 I'm a **Technical Lead at SmartLink Services (Karachi)**. I lead architecture and development for web apps, SaaS platforms, mobile apps and AI-powered features, backed by a strong background in web performance and technical SEO, so what we build is fast and easy to find.
 
-| 8+ | 7 | 2 | US + UK |
-|:--:|:--:|:--:|:--:|
-| Years in web | Companies | HackerRank-verified certificates | Client markets |
+| 8+ | US + UK | Semrush and HackerRank |
+|:--:|:--:|:--:|
+| Years in web | Client markets | Certified |
 
 ## 🛠️ What I Do
 
@@ -66,6 +66,16 @@ I'm a **Technical Lead at SmartLink Services (Karachi)**. I lead architecture an
 | [**The World Publishing Company**](https://khurram-shahzad.sitelyx.co/work) | SEO and marketing | Organic clicks up 75% in 3 months, page one for local publishing searches across the US |
 
 👉 [See all case studies](https://khurram-shahzad.sitelyx.co/work)
+
+## 🎓 Certifications
+
+| Issuer | Certificate | Date |
+|---|---|---|
+| **Semrush** | AI Search Operating System | Nov 2026 |
+| **Semrush** | Local SEO Essentials with Semrush | Nov 2026 |
+| **Semrush** | Getting Started with Semrush | Nov 2026 |
+| **HackerRank** | [Software Engineer Certificate](https://www.hackerrank.com/certificates/30d7a548b25e) | Feb 2026 |
+| **HackerRank** | [Frontend Developer (React) Certificate](https://www.hackerrank.com/certificates/419efa986b50) | Feb 2026 |
 
 ## 💼 Experience
 
