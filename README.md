@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Khurram%20Shahzad&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Technical%20Lead%20%7C%20Web%2C%20SaaS%20%26%20AI%20Solutions&descAlignY=60&descSize=18" alt="Khurram Shahzad banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Khurram%20Shahzad&fontColor=ffffff&fontSize=50" alt="Khurram Shahzad banner" />
 
 <a href="https://khurram-shahzad.sitelyx.co/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=620&lines=Technical+Lead+building+scalable+products;Laravel+%7C+Node.js+%7C+React+%7C+Next.js;SaaS+%7C+AI+Integration+%7C+Technical+SEO;Karachi%2C+serving+US+and+UK+clients" alt="Typing intro" /></a>
 
