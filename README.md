@@ -74,8 +74,12 @@ I'm a **Technical Lead at SmartLink Services (Karachi)**. I lead architecture an
 | **Semrush** | AI Search Operating System | Nov 2026 |
 | **Semrush** | Local SEO Essentials with Semrush | Nov 2026 |
 | **Semrush** | Getting Started with Semrush | Nov 2026 |
-| **HackerRank** | [Software Engineer Certificate](https://www.hackerrank.com/certificates/30d7a548b25e) | Feb 2026 |
-| **HackerRank** | [Frontend Developer (React) Certificate](https://www.hackerrank.com/certificates/419efa986b50) | Feb 2026 |
+| **HackerRank** | [Software Engineer (Role)](https://www.hackerrank.com/certificates/30d7a548b25e) | Feb 2026 |
+| **HackerRank** | [Frontend Developer React (Role)](https://www.hackerrank.com/certificates/419efa986b50) | Feb 2026 |
+| **HackerRank** | [Python Basic](https://www.hackerrank.com/certificates/75c901ac9d73) | Verified |
+| **HackerRank** | [SQL Advanced](https://www.hackerrank.com/certificates/abf444a349a1) | Verified |
+| **HackerRank** | [JavaScript Intermediate](https://www.hackerrank.com/certificates/be4d08926dba) | Verified |
+| **HackerRank** | [Problem Solving Intermediate](https://www.hackerrank.com/certificates/c7d91f1e69e7) | Verified |
 
 ## 💼 Experience
 
